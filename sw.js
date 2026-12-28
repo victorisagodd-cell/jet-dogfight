@@ -1,5 +1,5 @@
-const C='dogfight-v2';
-const F=['./','index.html','three.min.js','manifest.webmanifest','icons/icon-180.png','icons/icon-192.png','icons/icon-512.png','icons/maskable-192.png','icons/maskable-512.png'];
+const C='dogfight-v3';
+const F=['./','index.html','three.min.js','manifest.webmanifest','icons/icon-180.png','icons/icon-192.png','icons/icon-512.png','icons/maskable-192.png','icons/maskable-512.png','icons/buttons/ab.svg','icons/buttons/brk.svg','icons/buttons/camb.svg','icons/buttons/cobra.svg','icons/buttons/fire.svg','icons/buttons/full.svg','icons/buttons/go.svg','icons/buttons/gow.svg','icons/buttons/lock.svg','icons/buttons/msl.svg','icons/buttons/pbtn.svg','icons/buttons/quality.svg','icons/buttons/resume.svg','icons/buttons/rng.svg','icons/buttons/snd.svg','icons/buttons/td.svg','icons/buttons/todb.svg','icons/buttons/tu.svg','icons/buttons/wxb.svg'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith('dogfight-')&&n!==C).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
 // network first, so updates arrive; cache when offline
