@@ -1,11 +1,7 @@
-JET DOGFIGHT PWA FIX
+Jet Dogfight PWA
+1. Unzip. Upload the CONTENTS of the folder to any HTTPS host (Netlify Drop, GitHub Pages, Cloudflare Pages).
+2. Open the https link in Chrome on Android > menu > Install app (or Add to Home screen > Install).
+3. Remove the old shortcut first. Opening index.html straight from phone storage will not install.
 
-Upload/replace these files in the ROOT of the existing jet-dogfight GitHub repository:
-index.html
-manifest.webmanifest
-sw.js
-icon-192.png
-icon-512.png
-
-Keep all five files together in the repository root. You can leave icon.svg and README.txt there.
-After committing, wait for GitHub Pages to update. On the phone, remove the old home-screen shortcut, open the HTTPS game URL in Chrome, wait briefly, then check the Chrome menu for "Install app". If it still only says "Install and create shortcut", reload the site and check that both PNG icons and manifest.webmanifest are present in the repository root.
+Credits: F-15 by Muhamad Mirza Arrafi (CC BY 4.0). Missile by bohmerang (CC BY-NC-SA 4.0, non-commercial only).
+three.js r128 (MIT). Check the licences of your terrain source files before sharing publicly.
