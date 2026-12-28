@@ -1,14 +1,11 @@
-JET DOGFIGHT — PWA PACKAGE
+JET DOGFIGHT PWA FIX
 
-1. Upload ALL files in this folder to the ROOT of your GitHub repository.
-2. Keep the filenames exactly as they are.
-3. In GitHub, open Settings > Pages and enable deployment from your main branch / root.
-4. Wait for GitHub Pages to publish, then open the HTTPS website in Chrome.
-5. On Android: Chrome menu (three dots) > Install app / Add to Home screen.
-6. On Windows: open the website in Chrome or Edge, then use the install icon/menu.
+Upload/replace these files in the ROOT of the existing jet-dogfight GitHub repository:
+index.html
+manifest.webmanifest
+sw.js
+icon-192.png
+icon-512.png
 
-Important:
-- The game uses Three.js from a CDN, so the first launch needs internet.
-- The service worker caches the app shell and same-origin files. It does not bundle Three.js.
-- PWA installation requires HTTPS (GitHub Pages provides this).
-- This package does not create an APK or Play Store listing.
+Keep all five files together in the repository root. You can leave icon.svg and README.txt there.
+After committing, wait for GitHub Pages to update. On the phone, remove the old home-screen shortcut, open the HTTPS game URL in Chrome, wait briefly, then check the Chrome menu for "Install app". If it still only says "Install and create shortcut", reload the site and check that both PNG icons and manifest.webmanifest are present in the repository root.
